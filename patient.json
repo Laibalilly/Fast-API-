@@ -1,0 +1,59 @@
+{
+  "patients": [
+    {
+      "patient_id": "P001",
+      "name": "Ayesha Khan",
+      "age": 28,
+      "gender": "Female",
+      "contact": "0301-5678901",
+      "address": "Lahore, Pakistan",
+      "disease": "Diabetes Type 2",
+      "doctor_assigned": "Dr. Ahmed Raza",
+      "admission_date": "2025-11-01"
+    },
+    {
+      "patient_id": "P002",
+      "name": "Ali Raza",
+      "age": 35,
+      "gender": "Male",
+      "contact": "0322-4567890",
+      "address": "Karachi, Pakistan",
+      "disease": "Hypertension",
+      "doctor_assigned": "Dr. Sara Malik",
+      "admission_date": "2025-10-29"
+    },
+    {
+      "patient_id": "P003",
+      "name": "Fatima Noor",
+      "age": 42,
+      "gender": "Female",
+      "contact": "0345-7891234",
+      "address": "Islamabad, Pakistan",
+      "disease": "Asthma",
+      "doctor_assigned": "Dr. Bilal Hassan",
+      "admission_date": "2025-11-03"
+    },
+    {
+      "patient_id": "P004",
+      "name": "Zubair Hussain",
+      "age": 50,
+      "gender": "Male",
+      "contact": "0333-6543210",
+      "address": "Faisalabad, Pakistan",
+      "disease": "Heart Disease",
+      "doctor_assigned": "Dr. Hina Qureshi",
+      "admission_date": "2025-10-25"
+    },
+    {
+      "patient_id": "P005",
+      "name": "Sana Tariq",
+      "age": 30,
+      "gender": "Female",
+      "contact": "0312-1122334",
+      "address": "Multan, Pakistan",
+      "disease": "Migraine",
+      "doctor_assigned": "Dr. Khalid Mehmood",
+      "admission_date": "2025-11-02"
+    }
+  ]
+}
